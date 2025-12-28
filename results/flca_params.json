@@ -1,0 +1,27 @@
+{
+  "RandomForest": {
+    "params": {
+      "n_estimators": 75,
+      "max_depth": 7
+    },
+    "val_accuracy": 0.6444444444444445,
+    "best_team": "Real Madrid"
+  },
+  "SVM": {
+    "params": {
+      "C": 5.150815748125701,
+      "gamma": 0.1
+    },
+    "val_accuracy": 0.6,
+    "best_team": "Bayern Munich"
+  },
+  "XGBoost": {
+    "params": {
+      "n_estimators": 77,
+      "max_depth": 8,
+      "learning_rate": 0.2
+    },
+    "val_accuracy": 0.6,
+    "best_team": "Real Madrid"
+  }
+}

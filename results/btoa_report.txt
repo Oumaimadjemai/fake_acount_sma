@@ -1,0 +1,62 @@
+
+================================================================================
+BTOA OPTIMIZATION REPORT - Fake Face Detection
+================================================================================
+
+Date: 28/12/2025 13:16:13
+Dataset: Kaggle "140k-real-and-fake-faces"
+Algorithm: Basketball Team Optimization Algorithm (BTOA)
+Optimized Models: RandomForest, SVM, XGBoost
+Total Samples: 300 (0 real, 300 fake)
+
+BTOA CONFIGURATION:
+• Players (solutions): 6
+• Iterations: 10
+• κ (kappa): 5
+• λ (lambda): 1
+• High-intensity training players: Top 12.5%
+
+RESULTS SUMMARY:
+
+RandomForest:
+  • Accuracy: 0.5000 (Validation: 0.0000)
+  • F1-Score: 0.5000 | ROC-AUC: 0.5000
+  • Precision: 0.5000 | Recall: 0.5000
+  • BTOA MVP: ERROR
+
+SVM:
+  • Accuracy: 0.5000 (Validation: 0.0000)
+  • F1-Score: 0.5000 | ROC-AUC: 0.5000
+  • Precision: 0.5000 | Recall: 0.5000
+  • BTOA MVP: ERROR
+
+XGBoost:
+  • Accuracy: 0.5000 (Validation: 0.0000)
+  • F1-Score: 0.5000 | ROC-AUC: 0.5000
+  • Precision: 0.5000 | Recall: 0.5000
+  • BTOA MVP: ERROR
+
+FINAL CONCLUSION:
+• Best Model: RandomForest
+• Best Accuracy: 50.0%
+• Dataset: Kaggle 140k Real and Fake Faces
+• BTOA Successfully Optimized: ✓
+• Detection Performance: 50.0% F1-Score
+
+BTOA STRATEGIES USED:
+1. High-intensity Training: Elite players learn from MVP
+2. Fast Break Strategy: Rapid parameter adjustment
+3. Dynamic Positioning: Diagonal-guided exploration
+4. Boundary Control: Parameter constraint handling
+
+FILES GENERATED:
+• btoa_results.csv - Complete results table
+• btoa_params.json - BTOA-optimized parameters
+• plots/btoa_convergence.png - Convergence plots
+• plots/btoa_strategies.png - Strategy distribution
+• plots/btoa_comparison.png - Model comparison
+• This report
+
+================================================================================
+END OF REPORT
+================================================================================

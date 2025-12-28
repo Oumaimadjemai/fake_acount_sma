@@ -1,0 +1,49 @@
+
+================================================================================
+RAPPORT SMA TP3 - Détection de Faux Profils avec FLCA
+================================================================================
+
+Date d'exécution: 27/12/2025 20:40:16
+
+RÉSUMÉ DU PROJET:
+• Objectif: Détection automatique de faux profils
+• Méthode: Football League Championship Algorithm (FLCA)
+• Dataset: Images réelles vs fausses (300 échantillons)
+• Modèles optimisés: RandomForest, SVM, XGBoost
+
+RÉSULTATS DÉTAILLÉS:
+
+RandomForest:
+  • Accuracy: 0.6533 (Validation: 0.6444)
+  • F1-Score: 0.7045 | ROC-AUC: 0.7610
+  • Précision: 0.6078 | Rappel: 0.8378
+  • Équipe championne FLCA: Real Madrid
+
+SVM:
+  • Accuracy: 0.4800 (Validation: 0.6000)
+  • F1-Score: 0.6486 | ROC-AUC: 0.4730
+  • Précision: 0.4865 | Rappel: 0.9730
+  • Équipe championne FLCA: Bayern Munich
+
+XGBoost:
+  • Accuracy: 0.7067 (Validation: 0.6000)
+  • F1-Score: 0.7105 | ROC-AUC: 0.7724
+  • Précision: 0.6923 | Rappel: 0.7297
+  • Équipe championne FLCA: Real Madrid
+
+CONCLUSION:
+• Meilleur modèle: XGBoost
+• Performance: 70.7% d'accuracy
+• Gain FLCA: Optimisation efficace des hyperparamètres
+• Précision de détection: 69.2%
+
+FICHIERS GÉNÉRÉS:
+• accuracy_per_algo.csv - Tableau complet des résultats
+• flca_params.json - Paramètres optimaux par FLCA
+• plots/flca_convergence.png - Graphique de convergence
+• plots/comparison.png - Comparaison des performances
+• Ce rapport
+
+================================================================================
+FIN DU RAPPORT
+================================================================================

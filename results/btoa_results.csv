@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1-Score,ROC-AUC,Entropy,TP,TN,FP,FN,Best_Player,Val_Accuracy
+RandomForest,0.5,0.5,0.5,0.5,0.5,1.0,0,0,0,0,ERROR,0
+SVM,0.5,0.5,0.5,0.5,0.5,1.0,0,0,0,0,ERROR,0
+XGBoost,0.5,0.5,0.5,0.5,0.5,1.0,0,0,0,0,ERROR,0

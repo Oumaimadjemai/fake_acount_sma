@@ -1,0 +1,30 @@
+{
+  "RandomForest": {
+    "params": {
+      "n_estimators": 142,
+      "max_depth": 9,
+      "min_samples_split": 10
+    },
+    "val_accuracy": 1.0,
+    "best_player": "Michael Jordan"
+  },
+  "SVM": {
+    "params": {
+      "C": 0.035333312693334756,
+      "gamma": 0.09799187428125755,
+      "kernel": "rbf"
+    },
+    "val_accuracy": 0.5,
+    "best_player": "Michael Jordan"
+  },
+  "XGBoost": {
+    "params": {
+      "n_estimators": 100,
+      "max_depth": 9,
+      "learning_rate": 0.0026998171629935654,
+      "subsample": 0.8297322767188753
+    },
+    "val_accuracy": 0.5,
+    "best_player": "Michael Jordan"
+  }
+}

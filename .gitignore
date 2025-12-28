@@ -1,0 +1,4 @@
+# Ignore dataset
+real_vs_fake/
+*.jpg
+*.png

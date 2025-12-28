@@ -1,0 +1,39 @@
+{
+  "RandomForest": {
+    "params": {
+      "n_estimators": 100,
+      "max_depth": 10
+    },
+    "val_accuracy": 0.6488095238095238
+  },
+  "SVM": {
+    "params": {
+      "C": 10.0,
+      "gamma": 0.001
+    },
+    "val_accuracy": 0.7678571428571429
+  },
+  "XGBoost": {
+    "params": {
+      "learning_rate": 0.1,
+      "max_depth": 6
+    },
+    "val_accuracy": 0.7142857142857143
+  },
+  "MLP": {
+    "params": {
+      "hidden_layer_sizes": [
+        50,
+        50
+      ],
+      "alpha": 0.01
+    },
+    "val_accuracy": 0.7261904761904762
+  },
+  "LogisticRegression": {
+    "params": {
+      "C": 1.0
+    },
+    "val_accuracy": 0.7023809523809523
+  }
+}

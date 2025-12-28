@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1-Score,ROC-AUC,Entropy,TP,TN,FP,FN,Best_Team,Val_Accuracy
+RandomForest,0.6533,0.6078,0.8378,0.7045,0.761,0.6263,31,18,20,6,Real Madrid,0.6444
+SVM,0.48,0.4865,0.973,0.6486,0.473,0.6936,36,0,38,1,Bayern Munich,0.6
+XGBoost,0.7067,0.6923,0.7297,0.7105,0.7724,0.6023,27,26,12,10,Real Madrid,0.6

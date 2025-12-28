@@ -1,0 +1,21 @@
+
+RAPPORT SMA TP3 - Détection de Faux Profils
+Date: 2025-12-27 17:50:28
+Dataset: ../real_vs_fake/real-vs-fake/
+Nombre d'images: 1200
+Split: Train (840), Test (360)
+
+MEILLEUR MODÈLE: SVM
+Accuracy: 0.6722
+Precision: 0.6582
+Recall: 0.7167
+F1-Score: 0.6862
+ROC-AUC: 0.7440
+
+Métaheuristique utilisée: FLCA (Football League Championship Algorithm)
+Optimisation: 5 itérations par modèle
+
+Fichiers générés:
+- accuracy_per_algo.csv: Résultats détaillés
+- best_params.json: Meilleurs hyperparamètres
+- comparison_plot.png: Visualisation des résultats
